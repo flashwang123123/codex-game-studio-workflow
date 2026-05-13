@@ -1,0 +1,11 @@
+Codex Game Studio Workflow is an unofficial Codex adaptation of:
+
+Claude-Code-Game-Studios
+https://github.com/Donchitos/Claude-Code-Game-Studios
+
+Original author: Donchitos
+Original license: MIT License
+Original copyright: Copyright (c) 2026 Donchitos
+
+This adaptation preserves attribution and is intended to help Codex use the same general
+game-development workflow structure without Claude Code-specific runtime features.

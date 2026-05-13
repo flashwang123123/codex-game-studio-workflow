@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Studio Workflow"
+  short_description: "Run Claude Code Game Studios workflows in Codex."
+  default_prompt: "Use the Game Studio Workflow skill to guide my game project from idea to production."
